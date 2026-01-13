@@ -1,2 +1,2 @@
 # GitDemo
-intro to GitHub learning Python rom TuteDude
+intro to GitHub learning Python from TuteDude
